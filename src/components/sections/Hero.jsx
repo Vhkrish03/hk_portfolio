@@ -46,7 +46,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-4 text-lg font-medium text-slate-200 sm:text-xl"
+              className="mt-4 text-lg font-semibold text-slate-100 sm:text-xl"
             >
               {profile.title}
             </motion.p>
@@ -54,19 +54,19 @@ export default function Hero() {
             <motion.p
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.45, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-4 max-w-xl text-base leading-relaxed text-slate-400 sm:text-lg"
+              transition={{ duration: 0.45, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-2 max-w-xl text-base font-medium text-blue-300/90 sm:text-lg"
             >
-              {profile.heroSubheading}
+              {profile.headline}
             </motion.p>
 
             <motion.p
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-2 max-w-xl text-sm text-slate-500"
+              className="mt-4 max-w-xl text-sm leading-relaxed text-slate-400 sm:text-base"
             >
-              {profile.headline}
+              {profile.heroSubheading}
             </motion.p>
 
             <motion.div

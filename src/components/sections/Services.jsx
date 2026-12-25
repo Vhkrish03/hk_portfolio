@@ -3,8 +3,6 @@ import {
   Globe,
   Plug,
   LayoutDashboard,
-  Wrench,
-  Database,
 } from 'lucide-react'
 import { services } from '../../data/portfolioConfig'
 import SectionHeader from '../ui/SectionHeader'
@@ -15,8 +13,6 @@ const iconMap = {
   Globe,
   Plug,
   LayoutDashboard,
-  Wrench,
-  Database,
 }
 
 export default function Services() {
@@ -36,7 +32,7 @@ export default function Services() {
           />
         </Reveal>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:gap-6">
           {services.map((service, idx) => {
             const Icon = iconMap[service.icon] ?? Globe
             return (

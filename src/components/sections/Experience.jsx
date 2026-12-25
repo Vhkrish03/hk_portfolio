@@ -85,6 +85,11 @@ export default function Experience() {
                       </li>
                     ))}
                   </ul>
+                  {item.confidentialNote && (
+                    <p className="mt-4 text-xs leading-relaxed text-slate-500">
+                      {item.confidentialNote}
+                    </p>
+                  )}
                 </div>
               </article>
             </Reveal>

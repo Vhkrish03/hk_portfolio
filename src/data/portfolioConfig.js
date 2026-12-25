@@ -9,18 +9,17 @@ export const profile = {
   name: 'Hari Krishnan',
   shortLogo: 'HK',
   title: 'Junior Freelance Software Developer',
-  headline: 'Building Mobile Applications and Web Solutions for Businesses.',
+  headline: 'Building Mobile Applications and Web Solutions for Businesses',
   heroSubheading:
-    'I build mobile applications and web solutions using modern technologies.',
+    "I'm a Computer Engineering graduate with hands-on experience in application development, mobile technologies and web development. I enjoy building practical software solutions, solving technical problems and continuously improving my development skills.",
   location: 'Chennai, Tamil Nadu, India',
   shortLocation: 'Chennai, India',
   availabilityNote: 'Available for freelance & entry-level collaborations',
 
   introduction: [
-    'I am a Computer Engineering graduate interested in developing practical software solutions through mobile application development, web technologies, and backend integration.',
-    'I have hands-on project experience building food ordering and college management applications using Flutter, Dart, REST APIs, and database technologies.',
-    'I enjoy solving technical problems, exploring new technologies, and developing applications that address real-world requirements.',
-    'I also use AI-assisted development tools to improve productivity, debugging, and implementation while understanding, reviewing, and testing the generated code.',
+    "I'm a Computer Engineering graduate with practical experience in developing mobile applications and working with web technologies. I've contributed to application development projects and worked on academic and personal projects involving Flutter, Dart, REST APIs and databases.",
+    'I enjoy understanding problems, exploring technical solutions and building applications that provide practical value.',
+    'I also use AI-assisted development tools to support coding, debugging and problem-solving. I review and understand the generated implementation and use these tools as part of my development workflow.',
   ],
 
   careerObjective:
@@ -49,7 +48,7 @@ export const aboutHighlights = [
   {
     title: 'Responsible AI Workflow',
     description:
-      'Uses AI-assisted tools for faster debugging and drafting while carefully reviewing, understanding, and testing code.',
+      'Uses AI-assisted tools to support coding, debugging, and problem-solving while reviewing and understanding the generated implementation.',
     icon: 'Sparkles',
   },
 ]
@@ -78,100 +77,100 @@ export const navLinks = [
 
 export const skillCategories = [
   {
-    id: 'mobile',
+    id: 'programming-languages',
+    title: 'Programming Languages',
+    icon: 'Code2',
+    description: 'Core languages used across mobile, web, and backend projects.',
+    skills: ['Java', 'Dart', 'JavaScript'],
+  },
+  {
+    id: 'mobile-development',
     title: 'Mobile Development',
     icon: 'Smartphone',
-    description: 'Cross-platform mobile interfaces and application workflows.',
-    skills: ['Flutter', 'Dart'],
+    description: 'Cross-platform mobile application screens and workflows.',
+    skills: ['Flutter'],
   },
   {
-    id: 'programming',
-    title: 'Programming',
-    icon: 'Code2',
-    description: 'Core languages used for application and problem-solving work.',
-    skills: ['Java', 'JavaScript'],
-  },
-  {
-    id: 'frontend',
-    title: 'Frontend',
+    id: 'frontend-development',
+    title: 'Frontend Development',
     icon: 'Layout',
     description: 'Responsive web pages and component-based user interfaces.',
     skills: ['React.js', 'HTML', 'CSS'],
   },
   {
-    id: 'backend',
-    title: 'Backend',
+    id: 'backend-development',
+    title: 'Backend Development',
     icon: 'Server',
-    description: 'Server-side fundamentals and connecting apps to external APIs.',
-    skills: ['Spring Boot', 'REST API integration'],
+    description: 'Server-side fundamentals and connecting applications to APIs.',
+    skills: ['Spring Boot', 'REST APIs'],
   },
   {
     id: 'database',
     title: 'Database',
     icon: 'Database',
-    description: 'Relational data modelling, queries, and basic persistence.',
+    description: 'Relational data modelling, queries, and structured storage.',
     skills: ['MySQL', 'SQL'],
   },
   {
-    id: 'tools',
-    title: 'Tools and Platforms',
+    id: 'development-tools',
+    title: 'Development Tools',
     icon: 'Wrench',
-    description: 'Version control, build tooling, environments, and cloud basics.',
-    skills: ['Git', 'GitHub', 'Maven', 'Jenkins', 'Linux', 'Google Cloud'],
+    description: 'Version control, repository collaboration, and Java build tooling.',
+    skills: ['Git', 'GitHub', 'Maven'],
+  },
+  {
+    id: 'additional-exposure',
+    title: 'Additional Exposure',
+    icon: 'Cloud',
+    description: 'Foundational familiarity with CI, command-line environments, and cloud platforms.',
+    skills: ['Jenkins', 'Linux', 'Google Cloud'],
+    wide: true,
   },
 ]
 
 export const projects = [
   {
-    id: 'food-mart',
-    type: 'project',
+    id: 'saffood',
     badge: 'Project 01',
-    title: 'Food Mart – Food Ordering Management System',
+    title: 'Saffood – Food Ordering Application',
     description:
-      'A food ordering application developed to support food browsing and ordering workflows.',
+      'A food ordering application developed to provide users with a convenient way to interact with food ordering services. The project demonstrates mobile application development, interface implementation and integration with backend services.',
     technologies: ['Flutter', 'Dart', 'REST APIs', 'Git', 'GitHub'],
     screenshotUrl: '/images/Saffood Orange Cloche Logo.png',
-    screenshotAlt: 'Food Mart food ordering application logo and preview',
-    screenshotPlaceholderLabel: 'Food Mart App',
-    // Add real URLs below to activate the buttons
+    screenshotAlt: 'Saffood food ordering application logo',
+    screenshotPlaceholderLabel: 'Saffood App',
+    screenshotSubtext: '',
+    screenshotFit: 'contain',
     githubUrl: '',
-    liveUrl: 'https://www.figma.com/proto/3RKC8F86UCqTllTmGJtskG/saffood-app?node-id=15-817&t=ZpA0sofGkIfjWheg-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1',
-    note: '',
-    visualVariant: 'food-mart',
+    githubLabel: 'GitHub Repo',
+    frontendGithubUrl: '',
+    frontendGithubLabel: 'Frontend Source Code',
+    liveUrl:
+      'https://www.figma.com/proto/3RKC8F86UCqTllTmGJtskG/saffood-app?node-id=15-817&t=ZpA0sofGkIfjWheg-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1',
+    liveLabel: 'View Prototype',
+    statusNote: '',
+    visualVariant: 'saffood',
   },
   {
     id: 'college-erp',
-    type: 'project',
     badge: 'Project 02',
     title: 'College ERP Management System',
     description:
-      'A college management application developed to support digital management workflows and different user roles.',
+      'A college management application developed to support academic workflows and information management. The project involved working with application interfaces, backend API integration and structured data management.',
     technologies: ['Flutter', 'Dart', 'REST APIs', 'Git', 'GitHub'],
     screenshotUrl: '/images/college_illustration.png',
     screenshotAlt: 'College ERP Management System illustration',
     screenshotPlaceholderLabel: 'College ERP App',
-    // Add real URLs below to activate the buttons
+    screenshotSubtext: 'Project screenshots will be added soon.',
+    screenshotFit: 'contain',
     githubUrl: 'https://github.com/Vhkrish03/erp_saf_backend',
+    githubLabel: 'Backend Source Code',
+    frontendGithubUrl: '',
+    frontendGithubLabel: 'Frontend Source Code',
     liveUrl: '',
-    note: '',
+    liveLabel: 'Live Demo',
+    statusNote: '',
     visualVariant: 'college-erp',
-  },
-  {
-    id: 'arox-experience',
-    type: 'experience',
-    badge: 'Professional Experience',
-    title: 'AROX – Professional Application Development Experience',
-    description:
-      'Contributed to application development at Sparkh Infotech as an Application Developer.',
-    technologies: ['Sparkh Infotech', 'Application Developer', 'AROX Application'],
-    screenshotUrl: '',
-    screenshotAlt: 'Confidential work notice for AROX application experience',
-    screenshotPlaceholderLabel: 'Private / Proprietary Work',
-    githubUrl: '',
-    liveUrl: '',
-    confidentialNote:
-      'Proprietary source code, confidential business information, and restricted screenshots are intentionally omitted. This entry reflects professional experience rather than a publicly available project.',
-    visualVariant: 'arox',
   },
 ]
 
@@ -188,10 +187,11 @@ export const experiences = [
     summary:
       'Contributed to the development of the AROX application as an Application Developer at Sparkh Infotech.',
     responsibilities: [
-      'Assisted in developing and implementing application features based on project requirements.',
-      'Worked on application functionality, code modifications, and debugging to improve overall performance.',
-      'Collaborated on application development tasks and worked towards delivering functional requirements.'
-      ],
+      'Contributed to assigned application development tasks.',
+      'Worked on application-related code modifications and implementation changes.',
+    ],
+    confidentialNote:
+      'Proprietary source code, confidential details, and restricted screenshots are not shared publicly.',
   },
 ]
 
@@ -200,81 +200,66 @@ export const services = [
     id: 'flutter-dev',
     title: 'Flutter Mobile Application Development',
     description:
-      'Building clean, functional Android and cross-platform mobile apps with Flutter and Dart tailored to clear project requirements.',
+      'Building clean, functional mobile applications with Flutter and Dart based on clear project requirements and screen flows.',
     icon: 'Smartphone',
   },
   {
     id: 'web-dev',
     title: 'Responsive Website Development',
     description:
-      'Creating modern, mobile-friendly websites and landing pages using React.js, HTML, CSS, and Tailwind CSS.',
+      'Creating mobile-friendly websites and portfolio or business pages using React.js, HTML, CSS, and Tailwind CSS.',
     icon: 'Globe',
   },
   {
     id: 'api-integration',
     title: 'REST API Integration',
     description:
-      'Connecting mobile and web interfaces to existing REST APIs with proper data handling, loading states, and error feedback.',
+      'Connecting mobile or web interfaces to existing REST APIs with clear data display, loading indicators, and error handling.',
     icon: 'Plug',
   },
   {
     id: 'ui-dev',
     title: 'Application UI Development',
     description:
-      'Translating wireframes or basic requirements into structured, readable, and easy-to-navigate application screens.',
+      'Turning basic wireframes or requirements into structured, readable, and easy-to-navigate application screens.',
     icon: 'LayoutDashboard',
-  },
-  {
-    id: 'bug-fixing',
-    title: 'Bug Fixing and Maintenance',
-    description:
-      'Investigating UI glitches, API issues, and minor logic bugs to keep existing Flutter or web applications reliable.',
-    icon: 'Wrench',
-  },
-  {
-    id: 'db-integration',
-    title: 'Basic Database Integration',
-    description:
-      'Supporting straightforward relational data storage and SQL/MySQL queries for small applications and backend workflows.',
-    icon: 'Database',
   },
 ]
 
 export const workProcess = [
   {
     step: '01',
-    title: 'Understand Requirements',
+    title: 'Understanding Requirements',
     description:
-      'Clarify the goal, target users, core features, and timeline before writing code.',
+      'Discuss the project goal, core screens, expected features, and scope before development begins.',
     icon: 'MessageSquare',
   },
   {
     step: '02',
-    title: 'Plan the Solution',
+    title: 'Planning and Analysis',
     description:
-      'Outline screens, data flow, API needs, and a practical step-by-step build plan.',
+      'Break down the required flows, API needs, and deliverables into a clear implementation plan.',
     icon: 'ClipboardList',
   },
   {
     step: '03',
-    title: 'Develop the Application',
+    title: 'Development and Implementation',
     description:
-      'Implement clean, modular code using version control with regular progress updates.',
+      'Build the interface and integrations in clean, readable code with regular progress updates.',
     icon: 'Code2',
   },
   {
     step: '04',
-    title: 'Test and Debug',
+    title: 'Testing and Improvements',
     description:
-      'Check responsiveness, core user flows, API responses, and fix issues carefully.',
+      'Review core user flows and responsive layouts for the agreed scope and resolve reported issues.',
     icon: 'Bug',
   },
   {
     step: '05',
-    title: 'Deliver the Project',
+    title: 'Delivery and Support',
     description:
-      'Hand over the tested build, source code, and basic documentation for next steps.',
+      'Hand over the completed build and source code, with post-delivery support limited to what is agreed for the project.',
     icon: 'Rocket',
   },
 ]
-
