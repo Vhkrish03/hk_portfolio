@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0b1120" />
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#0f172a" stroke="#1e293b" stroke-width="2" />
+  <g opacity="0.22" stroke="#334155" stroke-width="1">
+    <path d="M900 48v534M1000 48v534M1100 48v534M48 200h1104M48 400h1104" />
+  </g>
+  <rect x="104" y="138" width="68" height="68" rx="16" fill="#172554" stroke="#3b82f6" stroke-width="2" />
+  <path d="M124 157v30M142 157v30M124 172h18M152 157v30M152 173l12-16M155 170l10 17" stroke="#93c5fd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="104" y="280" fill="#60a5fa" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="2">JUNIOR FREELANCE SOFTWARE DEVELOPER</text>
+  <text x="104" y="362" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="72" font-weight="700">Hari Krishnan</text>
+  <text x="104" y="426" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="400">Building Mobile Applications and Web Solutions for Businesses.</text>
+  <text x="104" y="502" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22">Flutter · Dart · React.js · Java · REST APIs · MySQL   |   Chennai, India</text>
+</svg>
+
